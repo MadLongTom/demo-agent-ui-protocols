@@ -1,0 +1,19 @@
+{
+  "name": "demo-agent-ui-protocols",
+  "version": "1.0.0",
+  "description": "Demo showcasing AG-UI, A2UI, and MCP-UI protocols",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "dev:web": "pnpm --filter web dev",
+    "build": "pnpm run --parallel build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

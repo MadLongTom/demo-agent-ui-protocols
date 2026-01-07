@@ -1,0 +1,14 @@
+[project]
+name = "mcp-ui-agent"
+version = "0.1.0"
+description = "MCP-UI Protocol Demo Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    "openai>=1.10.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
